@@ -11,4 +11,8 @@ function getComputerChoice () {
     }
     console.log(choice);
 }
+function getHumanChoice () {
+    let choice = prompt("Make your move, type \"rock\" \"paper\" or \"scissors\".");
+}
+getHumanChoice ();
 getComputerChoice ();
