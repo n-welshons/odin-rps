@@ -62,9 +62,30 @@ function playRound(humanChoice, computerChoice) {
         round += 1;
     }
 }
+function playGame() {
+    while (round < 5) {
+        const humanSelection = getHumanChoice();
+        const computerSelection = getComputerChoice();
+        playRound(humanSelection, computerSelection);
+        if (round <= 4) {
+            console.log("the curent score is player: " + humanScore + " computer: " + computerScore + ".");
+        }
+    }
+    console.log("the final score is player: " + humanScore + " computer: " + computerScore + ".");
+    if (humanScore > computerScore) {
+        console.log("congratulations you have won the game!");
+    }
+    else if (humanScore < computerScore) {
+        console.log("you have lost the game");
+    }
+    else {
+        console.log("it's a tie.");
+    }
+
+}
 let round = 0;
 let humanScore = 0;
 let computerScore = 0;
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
-playRound(humanSelection, computerSelection);
+playGame();
+
+
